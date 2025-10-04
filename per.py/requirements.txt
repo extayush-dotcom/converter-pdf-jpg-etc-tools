@@ -1,0 +1,12 @@
+streamlit
+pdf2image
+Pillow
+img2pdf
+pytesseract
+opencv-python
+numpy
+PyMuPDF
+pypdf
+pikepdf
+easyocr
+torch
